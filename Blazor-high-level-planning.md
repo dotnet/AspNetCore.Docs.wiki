@@ -15,7 +15,7 @@
     * [ ] Build a client-server Blazor projects with Visual Studio Code
     * [ ] Build a client-server Blazor projects with the .NET Core CLI
   * [ ] Fundamentals
-    * [ ] Razor concepts
+    * [ ] Razor concepts (that apply specifically to Blazor, if any)
     * [ ] Components
     * [ ] Lifecycle (+StateHasChanged)
     * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
