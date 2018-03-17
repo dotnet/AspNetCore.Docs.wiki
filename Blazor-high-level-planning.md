@@ -32,8 +32,8 @@
   * [ ] Performance
   * [ ] Host and deploy
     * [ ] Standalone
-      * [ ] Host on the Azure CDN (standalone)
-      * [ ] Host on a file server (standalone)
+      * [ ] Host on the Azure CDN
+      * [ ] Host on a file server
     * [ ] Client-server (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
       * [ ] Host on Windows with Azure App Service
       * [ ] Host on Windows with IIS
