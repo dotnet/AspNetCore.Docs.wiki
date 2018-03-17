@@ -53,7 +53,7 @@
 
 # Topic development sequence
 
-The following topics will be merged in a single batch of five PRs.
+The following topics will be created on a `blazor` branch, reviewed, and approved. When all five are ready, `blazor` branch will be merged into `master`.
 
 1. Landing page (PR 1)
 1. Introduction: Index (PR 1)
