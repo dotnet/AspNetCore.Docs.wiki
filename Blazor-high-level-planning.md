@@ -62,5 +62,4 @@
 1. Tutorials: Build a client-server Blazor solution with Visual Studio
 1. Fundamentals: Index
 1. Host and deploy: Index
-1. Host and deploy: Standalone
 1. Troubleshooting: Index
