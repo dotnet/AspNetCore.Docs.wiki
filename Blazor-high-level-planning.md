@@ -56,7 +56,6 @@
 1. Introduction: Index
 1. Introduction: Advanced Blazor concepts
 1. Introduction: FAQ
-1. Introduction
 1. Get started: Index
 1. Tutorials: Index
 1. Tutorials: Build a Blazor app with Visual Studio
