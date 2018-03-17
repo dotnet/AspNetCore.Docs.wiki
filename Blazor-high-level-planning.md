@@ -59,6 +59,7 @@
 1. Get started: Index
 1. Tutorials: Index
 1. Tutorials: Build a Blazor app with Visual Studio
+1. Tutorials: Build a client-server Blazor solution with Visual Studio
 1. Fundamentals: Index
 1. Host and deploy: Index
 1. Host and deploy: Standalone
