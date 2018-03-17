@@ -1,7 +1,7 @@
 # Outline
 
-* [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo)
-  * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/)).
+* [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+  * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] FAQ (Ref: Wiki FAQ)
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post)
   * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
@@ -39,8 +39,8 @@
       * [ ] Host on Windows with IIS
       * [ ] Host on Linux with Nginx
     * [ ] Directory structure (of Blazor assets)
-  * [ ] Common errors reference
-  * [ ] Release notes
+  * [ ] Troubleshooting
+    * [ ] Common errors reference
 
 # Notes
 
@@ -49,3 +49,18 @@
 * No work-in-progress or upcoming features lists
 * Rely on the existing [aspnet/Docs Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
 * Developers land on *Tutorials* from the .NET site pages
+
+# Topic development sequence
+
+1. Landing page
+1. Introduction: Index
+1. Introduction: Advanced Blazor concepts
+1. Introduction: FAQ
+1. Introduction
+1. Get started: Index
+1. Tutorials: Index
+1. Tutorials: Build a Blazor app with Visual Studio
+1. Fundamentals: Index
+1. Host and deploy: Index
+1. Host and deploy: Standalone
+1. Troubleshooting: Index
