@@ -1,1 +1,43 @@
-Welcome to Blazor high level planning!
+# Outline
+
+* [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo)
+  * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/)).
+    * [ ] FAQ (Ref: Wiki FAQ)
+    * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post)
+  * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
+  * [ ] Tutorials **[Developers land here from the .NET site pages]**
+    * [ ] Build a Blazor app with Visual Studio
+    * [ ] Build a Blazor app with Visual Studio for Mac
+    * [ ] Build a Blazor app with Visual Studio Code
+    * [ ] Build a Blazor app with the .NET Core CLI
+    * [ ] Build a client-server Blazor solution with Visual Studio
+    * [ ] Build a client-server Blazor solution with Visual Studio for Mac
+    * [ ] Build a client-server Blazor projects with Visual Studio Code
+    * [ ] Build a client-server Blazor projects with the .NET Core CLI
+  * [ ] Fundamentals
+    * [ ] Configuration
+    * [ ] App startup
+    * [ ] Razor concepts (components, DI) and functions
+    * [ ] Lifecycle (+StateHasChanged)
+    * [ ] Databinding
+    * [ ] Event binding
+    * [ ] Render fragments
+    * [ ] Routing
+    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
+    * [ ] Logging
+    * [ ] Error handling
+  * [ ] Test and debug (e.g., [live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
+  * [ ] Data access
+  * [ ] Security
+  * [ ] Performance
+  * [ ] Host and deploy
+    * [ ] Standalone
+      * [ ] Host on the Azure CDN (standalone)
+      * [ ] Host on a file server (standalone)
+    * [ ] Client-server (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
+      * [ ] Host on Windows with Azure App Service
+      * [ ] Host on Windows with IIS
+      * [ ] Host on Linux with Nginx
+    * [ ] Directory structure (of Blazor assets)
+  * [ ] Common errors reference
+  * [ ] Release notes
