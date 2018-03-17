@@ -47,5 +47,5 @@
 * No doc stubs
 * *Blazor is preview* INCLUDE notice on every topic
 * No work-in-progress or upcoming features lists
-* Rely on the existing aspnet/Docs [Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
+* Rely on the existing [aspnet/Docs Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
 * Developers land on *Tutorials* from the .NET site pages
