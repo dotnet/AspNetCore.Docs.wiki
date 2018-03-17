@@ -1,8 +1,8 @@
 # Outline
 
 * [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+  * [ ] Build your first Blazor app (tutorial format; VS-based; downloadable sample)
   * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
-    * [ ] FAQ (Ref: Wiki FAQ)
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post)
   * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
   * [ ] Tutorials
@@ -15,15 +15,14 @@
     * [ ] Build a client-server Blazor projects with Visual Studio Code
     * [ ] Build a client-server Blazor projects with the .NET Core CLI
   * [ ] Fundamentals
-    * [ ] Configuration
-    * [ ] App startup
-    * [ ] Razor concepts (components, DI) and functions
+    * [ ] Razor concepts
+    * [ ] Components
     * [ ] Lifecycle (+StateHasChanged)
+    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
     * [ ] Databinding
     * [ ] Event binding
     * [ ] Render fragments
     * [ ] Routing
-    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
     * [ ] Logging
     * [ ] Error handling
   * [ ] Test and debug (e.g., [live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
@@ -50,17 +49,19 @@
 * No work-in-progress or upcoming features lists
 * Rely on the existing [aspnet/Docs Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
 * Developers land on *Tutorials* from the .NET site pages
+* Release notes will be maintained in the Blazor repo
+* FAQ will be maintained in the Blazor repo Wiki
 
 # Topic development sequence
 
-The following topics will be created on a `blazor` branch, reviewed, and approved. When all five are ready, `blazor` branch will be merged into `master`.
+The following topics will be created on a `blazor` branch, reviewed, and approved. When all six are ready, `blazor` branch will be merged into `master`.
 
 1. Landing page (PR 1)
 1. Introduction: Index (PR 1)
-1. Introduction: FAQ (PR 1)
 1. Get started: Index (PR 1)
-1. Tutorials: Index (PR 2)
-1. Tutorials: Build a Blazor app with Visual Studio (PR 2)
-1. Tutorials: Build a client-server Blazor solution with Visual Studio (PR 3)
-1. Host and deploy: Index (PR 4)
-1. Troubleshooting: Index (PR 5)
+1. Build your first Blazor app (PR 2)
+1. Tutorials: Index (PR 3)
+1. Tutorials: Build a Blazor app with Visual Studio (PR 3)
+1. Tutorials: Build a client-server Blazor solution with Visual Studio (PR 4)
+1. Host and deploy: Index (PR 5)
+1. Troubleshooting: Index (PR 6)
