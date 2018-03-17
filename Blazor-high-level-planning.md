@@ -53,14 +53,14 @@
 
 # Topic development sequence
 
-1. Landing page
-1. Introduction: Index
-1. Introduction: Advanced Blazor concepts
-1. Introduction: FAQ
-1. Get started: Index
-1. Tutorials: Index
-1. Tutorials: Build a Blazor app with Visual Studio
-1. Tutorials: Build a client-server Blazor solution with Visual Studio
-1. Fundamentals: Index
-1. Host and deploy: Index
-1. Troubleshooting: Index
+The following topics will be merged in a single batch of five PRs.
+
+1. Landing page (PR 1)
+1. Introduction: Index (PR 1)
+1. Introduction: FAQ (PR 1)
+1. Get started: Index (PR 1)
+1. Tutorials: Index (PR 2)
+1. Tutorials: Build a Blazor app with Visual Studio (PR 2)
+1. Tutorials: Build a client-server Blazor solution with Visual Studio (PR 3)
+1. Host and deploy: Index (PR 4)
+1. Troubleshooting: Index (PR 5)
