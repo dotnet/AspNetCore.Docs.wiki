@@ -5,7 +5,7 @@
     * [ ] FAQ (Ref: Wiki FAQ)
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post)
   * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
-  * [ ] Tutorials **[Developers land here from the .NET site pages]**
+  * [ ] Tutorials **Developers land here from the .NET site pages**
     * [ ] Build a Blazor app with Visual Studio
     * [ ] Build a Blazor app with Visual Studio for Mac
     * [ ] Build a Blazor app with Visual Studio Code
@@ -41,3 +41,10 @@
     * [ ] Directory structure (of Blazor assets)
   * [ ] Common errors reference
   * [ ] Release notes
+
+# Notes
+
+* No doc stubs
+* *Blazor is preview* INCLUDE notice on every topic
+* No work-in-progress or upcoming features lists
+* Rely on the existing aspnet/Docs [Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
