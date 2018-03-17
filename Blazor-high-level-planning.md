@@ -44,6 +44,7 @@
 
 # Notes
 
+* Blazor docs to appear in the [Client-side development node](https://docs.microsoft.com/en-us/aspnet/core/client-side/) of the aspnet/Docs repo.
 * No doc stubs
 * "*Blazor is preview*" INCLUDE notice on every topic
 * No work-in-progress or upcoming features lists
