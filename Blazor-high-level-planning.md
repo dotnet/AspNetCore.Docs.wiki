@@ -48,7 +48,7 @@
 * "*Blazor is preview*" INCLUDE notice on every topic
 * No work-in-progress or upcoming features lists
 * Rely on the existing [aspnet/Docs Contribute page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
-* Developers land on *Tutorials* from the .NET site pages
+* Developers land on *Build your first Blazor app* from the .NET site pages
 * Release notes will be maintained in the Blazor repo
 * FAQ will be maintained in the Blazor repo Wiki
 
