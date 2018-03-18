@@ -54,7 +54,7 @@
 
 # Topic development sequence
 
-The following topics will be created on a `blazor` branch, reviewed, and approved. When all six are ready, `blazor` branch will be merged into `master`.
+The following topics will be created on a `blazor` branch, reviewed, and approved. When all six are ready, `blazor` branch will be merged into `master`. This is a suggestion: Topic selection is TBD.
 
 1. Landing page (PR 1)
 1. Introduction: Index (PR 1)
