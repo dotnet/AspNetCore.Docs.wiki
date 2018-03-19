@@ -3,7 +3,7 @@
 * [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
   * [ ] Build your first Blazor app (tutorial format; VS-based; standalone app; downloadable sample)
   * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
-    * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post)
+    * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
   * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
   * [ ] Tutorials
     * [ ] Build a Blazor app with Visual Studio
