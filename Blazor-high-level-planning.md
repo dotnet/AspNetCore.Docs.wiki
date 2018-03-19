@@ -37,6 +37,7 @@
     * [ ] Standalone
       * [ ] Host on the Azure CDN
       * [ ] Host on a file server
+      * [ ] Host on GitHub Pages
     * [ ] Client-server (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
       * [ ] Host on Windows with Azure App Service
       * [ ] Host on Windows with IIS
