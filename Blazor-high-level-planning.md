@@ -16,7 +16,7 @@
     * [ ] Build client-server Blazor projects with the .NET Core CLI
   * [ ] Blazor fundamentals
     * [ ] Razor concepts for Blazor (specifically for Blazor, if any; link to Razor docs for the rest)
-    * [ ] Blazor components (DI)
+    * [ ] Blazor Components (DI)
     * [ ] Blazor JavaScript and TypeScript interop
     * [ ] Blazor Render Fragments
     * [ ] Blazor layouts
@@ -32,8 +32,8 @@
     * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
     * [ ] Blazor unit testing
   * [ ] Data access in Blazor
-  * [ ] Blazor security
-  * [ ] Blazor performance
+  * [ ] Security in Blazor
+  * [ ] Performance in Blazor
   * [ ] Host and deploy Blazor apps
     * [ ] Blazor standalone deployments
       * [ ] Host Blazor on the Azure CDN
