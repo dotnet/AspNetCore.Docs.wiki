@@ -15,7 +15,7 @@
     * [ ] Build a client-server Blazor projects with Visual Studio Code
     * [ ] Build a client-server Blazor projects with the .NET Core CLI
   * [ ] Fundamentals
-    * [ ] Razor concepts (that apply specifically to Blazor, if any; link to Razor docs)
+    * [ ] Razor concepts (specifically for Blazor, if any; link to Razor docs for the rest)
     * [ ] Components (DI)
     * [ ] Javascript and Typescript interop
     * [ ] Render fragments
