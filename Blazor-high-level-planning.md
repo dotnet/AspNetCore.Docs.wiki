@@ -51,7 +51,7 @@
 # Notes
 
 * Blazor docs to appear in the [Client-side development node](https://docs.microsoft.com/en-us/aspnet/core/client-side/) of the aspnet/Docs repo.
-* Blazor topics titles will contain "Blazor" as the technology name (and not "ASP.NET Core"). Where possible, the name will be prefixed to the content name (e.g., "Blazor components", "Blazor Security," "Blazor Routing"). In some cases, "Blazer" will probably work better as a post-fix (e.g., "Host and deploy Blazor apps"). In some cases, "Blazor" works better inline (e.g, "Build a Blazor app with Visual Studio"). Links within topics will not include "Blazor" (e.g., "To learn more, see the [Components](xref:xxxx) topic.").
+* Blazor topics titles will contain "Blazor" as the technology name (and not "ASP.NET Core"). Where possible, the name will be prefixed to the content name (e.g., "Blazor components", "Blazor Security," "Blazor Routing"). In some cases, "Blazer" will probably work better as a post-fix (e.g., "Host and deploy Blazor apps"). In some cases, "Blazor" works better inline (e.g, "Build a Blazor app with Visual Studio"). Links within topics will not include "Blazor" (e.g., "To learn more, see the \[Components](xref:xxxx) topic.").
 * No doc stubs
 * "*Blazor is preview*" INCLUDE notice on every topic
 * No work-in-progress or upcoming features lists
