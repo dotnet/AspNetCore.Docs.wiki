@@ -34,7 +34,7 @@
   * [ ] Blazor data access
   * [ ] Blazor security
   * [ ] Blazor performance
-  * [ ] Host and deploy Blazor apps
+  * [ ] Host and deploy Blazor
     * [ ] Blazor standalone deployments
       * [ ] Host Blazor on the Azure CDN
       * [ ] Host Blazor on a file server
@@ -62,14 +62,11 @@
 
 # Topic development sequence
 
-The following topics will be created on a `blazor` branch, reviewed, and approved. When all six are ready, `blazor` branch will be merged into `master`. This is a suggestion: Topic selection is TBD.
+The following topics will be created on a `blazor` branch, reviewed, and approved. When 0.1.0 is released, the `blazor` branch will be merged into `master`.
 
-1. Landing page (PR 1)
-1. Introduction: Index (PR 1)
-1. Get started: Index (PR 1)
+1. Blazor (landing page) (PR 1)
+1. Introduction to Blazor: Index (PR 1)
+1. Get started with Blazor: Index (PR 1)
 1. Build your first Blazor app (PR 2)
-1. Tutorials: Index (PR 3)
-1. Tutorials: Build a Blazor app with Visual Studio (PR 3)
-1. Tutorials: Build a client-server Blazor solution with Visual Studio (PR 4)
-1. Host and deploy: Index (PR 5)
-1. Troubleshooting: Index (PR 6)
+1. Host and deploy Blazor: Index (PR 3)
+1. Blazor troubleshooting: Index (PR 4)
