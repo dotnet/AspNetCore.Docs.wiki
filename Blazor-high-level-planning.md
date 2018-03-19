@@ -15,14 +15,16 @@
     * [ ] Build a client-server Blazor projects with Visual Studio Code
     * [ ] Build a client-server Blazor projects with the .NET Core CLI
   * [ ] Fundamentals
-    * [ ] Razor concepts (that apply specifically to Blazor, if any)
-    * [ ] Components
-    * [ ] Lifecycle (+StateHasChanged)
-    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
-    * [ ] Databinding
-    * [ ] Event binding
+    * [ ] Razor concepts (that apply specifically to Blazor, if any; link to Razor docs)
+    * [ ] Components (DI, JS interop)
     * [ ] Render fragments
+    * [ ] Layouts
     * [ ] Routing
+    * [ ] Server-side rendering
+    * [ ] Lifecycle (with StateHasChanged)
+    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
+    * [ ] Databinding and validation
+    * [ ] Event binding
     * [ ] Logging
     * [ ] Error handling
   * [ ] Test and debug (e.g., [live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
@@ -38,6 +40,7 @@
       * [ ] Host on Windows with IIS
       * [ ] Host on Linux with Nginx
     * [ ] Directory structure (of Blazor assets)
+    * [ ] Deployment to non-WebAssembly browsers (asm.js)
   * [ ] Troubleshooting
     * [ ] Common errors reference
 
