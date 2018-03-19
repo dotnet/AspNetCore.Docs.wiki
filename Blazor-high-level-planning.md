@@ -12,8 +12,8 @@
     * [ ] Build a Blazor app with the .NET Core CLI
     * [ ] Build a client-server Blazor solution with Visual Studio
     * [ ] Build a client-server Blazor solution with Visual Studio for Mac
-    * [ ] Build a client-server Blazor projects with Visual Studio Code
-    * [ ] Build a client-server Blazor projects with the .NET Core CLI
+    * [ ] Build client-server Blazor projects with Visual Studio Code
+    * [ ] Build client-server Blazor projects with the .NET Core CLI
   * [ ] Blazor fundamentals
     * [ ] Razor concepts for Blazor (specifically for Blazor, if any; link to Razor docs for the rest)
     * [ ] Blazor components (DI)
