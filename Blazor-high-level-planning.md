@@ -26,14 +26,14 @@
     * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
     * [ ] Blazor databinding and validation
     * [ ] Blazor event binding
-    * [ ] Logging in Blazor
-    * [ ] Error handling in Blazor
+    * [ ] Blazor logging
+    * [ ] Blazor error handling
   * [ ] Test and debug Blazor apps
     * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
     * [ ] Blazor unit testing
-  * [ ] Data access in Blazor
-  * [ ] Security in Blazor
-  * [ ] Performance in Blazor
+  * [ ] Blazor data access
+  * [ ] Blazor security
+  * [ ] Blazor performance
   * [ ] Host and deploy Blazor apps
     * [ ] Blazor standalone deployments
       * [ ] Host Blazor on the Azure CDN
