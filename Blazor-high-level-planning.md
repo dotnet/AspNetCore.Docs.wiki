@@ -27,7 +27,9 @@
     * [ ] Event binding
     * [ ] Logging
     * [ ] Error handling
-  * [ ] Test and debug (e.g., [live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
+  * [ ] Test and debug
+    * [ ] Development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
+    * [ ] Unit testing
   * [ ] Data access
   * [ ] Security
   * [ ] Performance
