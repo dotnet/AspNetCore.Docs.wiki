@@ -2,10 +2,10 @@
 
 * [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
   * [ ] Build your first Blazor app (tutorial format; VS-based; standalone app; downloadable sample)
-  * [ ] Introduction (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
+  * [ ] Introduction to Blazor (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
-  * [ ] Get started (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
-  * [ ] Tutorials
+  * [ ] Get started with Blazor (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
+  * [ ] Blazor Tutorials
     * [ ] Build a Blazor app with Visual Studio
     * [ ] Build a Blazor app with Visual Studio for Mac
     * [ ] Build a Blazor app with Visual Studio Code
@@ -14,39 +14,39 @@
     * [ ] Build a client-server Blazor solution with Visual Studio for Mac
     * [ ] Build a client-server Blazor projects with Visual Studio Code
     * [ ] Build a client-server Blazor projects with the .NET Core CLI
-  * [ ] Fundamentals
-    * [ ] Razor concepts (specifically for Blazor, if any; link to Razor docs for the rest)
-    * [ ] Components (DI)
-    * [ ] Javascript and Typescript interop
-    * [ ] Render fragments
-    * [ ] Layouts
-    * [ ] Server-side rendering
-    * [ ] Routing
-    * [ ] Lifecycle (with StateHasChanged)
-    * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
-    * [ ] Databinding and validation
-    * [ ] Event binding
-    * [ ] Logging
-    * [ ] Error handling
-  * [ ] Test and debug
-    * [ ] Development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
-    * [ ] Unit testing
-  * [ ] Data access
-  * [ ] Security
-  * [ ] Performance
-  * [ ] Host and deploy
-    * [ ] Standalone
-      * [ ] Host on the Azure CDN
-      * [ ] Host on a file server
-      * [ ] Host on GitHub Pages
-    * [ ] Client-server (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
-      * [ ] Host on Windows with Azure App Service
-      * [ ] Host on Windows with IIS
-      * [ ] Host on Linux with Nginx
-    * [ ] Directory structure (of Blazor assets)
-    * [ ] Deployment to non-WebAssembly browsers (asm.js)
-  * [ ] Troubleshooting
-    * [ ] Common errors reference
+  * [ ] Blazor fundamentals
+    * [ ] Razor concepts for Blazor (specifically for Blazor, if any; link to Razor docs for the rest)
+    * [ ] Blazor components (DI)
+    * [ ] Blazor JavaScript and TypeScript interop
+    * [ ] Blazor Render fragments
+    * [ ] Layouts in Blazor
+    * [ ] Server-side rendering in Blazor
+    * [ ] Blazor routing
+    * [ ] Blazor lifecycle (with StateHasChanged)
+    * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
+    * [ ] Blazor databinding and validation
+    * [ ] Blazor event binding
+    * [ ] Logging in Blazor
+    * [ ] Error handling in Blazor
+  * [ ] Test and debug Blazor apps
+    * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
+    * [ ] Blazor unit testing
+  * [ ] Data access in Blazor
+  * [ ] Blazor security
+  * [ ] Blazor performance
+  * [ ] Host and deploy Blazor apps
+    * [ ] Blazor standalone deployments
+      * [ ] Host Blazor on the Azure CDN
+      * [ ] Host Blazor on a file server
+      * [ ] Host Blazor on GitHub Pages
+    * [ ] Blazor client-server deployments (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
+      * [ ] Host Blazor on Windows with Azure App Service
+      * [ ] Host Blazor on Windows with IIS
+      * [ ] Host Blazor on Linux with Nginx
+    * [ ] Blazor directory structure
+    * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
+  * [ ] Blazor troubleshooting
+    * [ ] Blazor common errors reference
 
 # Notes
 
