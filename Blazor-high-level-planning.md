@@ -19,8 +19,8 @@
     * [ ] Components (DI, JS interop)
     * [ ] Render fragments
     * [ ] Layouts
-    * [ ] Routing
     * [ ] Server-side rendering
+    * [ ] Routing
     * [ ] Lifecycle (with StateHasChanged)
     * [ ] App state/session (https://github.com/aspnet/Blazor/pull/205)
     * [ ] Databinding and validation
