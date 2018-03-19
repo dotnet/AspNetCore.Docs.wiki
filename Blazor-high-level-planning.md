@@ -1,11 +1,11 @@
 # Outline
 
-* [ ] Landing page (TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+* [ ] Blazor (landing page; content: TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
   * [ ] Build your first Blazor app (tutorial format; VS-based; standalone app; downloadable sample)
   * [ ] Introduction to Blazor (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
   * [ ] Get started with Blazor (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
-  * [ ] Blazor Tutorials
+  * [ ] Blazor tutorials
     * [ ] Build a Blazor app with Visual Studio
     * [ ] Build a Blazor app with Visual Studio for Mac
     * [ ] Build a Blazor app with Visual Studio Code
@@ -18,9 +18,9 @@
     * [ ] Razor concepts for Blazor (specifically for Blazor, if any; link to Razor docs for the rest)
     * [ ] Blazor components (DI)
     * [ ] Blazor JavaScript and TypeScript interop
-    * [ ] Blazor Render fragments
-    * [ ] Layouts in Blazor
-    * [ ] Server-side rendering in Blazor
+    * [ ] Blazor Render Fragments
+    * [ ] Blazor layouts
+    * [ ] Blazor server-side rendering
     * [ ] Blazor routing
     * [ ] Blazor lifecycle (with StateHasChanged)
     * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
