@@ -1,33 +1,38 @@
 # Outline
 
-* [ ] Blazor (landing page; content: TOC, define & describe Blazor, docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
-  * [ ] Build your first Blazor app (tutorial format; VS-based; standalone app; downloadable sample)
+* [ ] Blazor (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+  * [ ] Build your first Blazor app (IDE agnostic xplat format; standalone app; downloadable sample)
+  * [ ] Build a client-server Blazor app (IDE agnostic xplat format; downloadable sample)
   * [ ] Introduction to Blazor (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
-  * [ ] Get started with Blazor (Ref: README): Prereqs, Build, Run tests, Run end-to-end tests, Run all tests, Build VS tooling, Use VS tooling
-  * [ ] Blazor tutorials
-    * [ ] Build a Blazor app with Visual Studio
-    * [ ] Build a Blazor app with Visual Studio for Mac
-    * [ ] Build a Blazor app with Visual Studio Code
-    * [ ] Build a Blazor app with the .NET Core CLI
-    * [ ] Build a client-server Blazor solution with Visual Studio
-    * [ ] Build a client-server Blazor solution with Visual Studio for Mac
-    * [ ] Build client-server Blazor projects with Visual Studio Code
-    * [ ] Build client-server Blazor projects with the .NET Core CLI
-  * [ ] Blazor fundamentals
-    * [ ] Razor concepts for Blazor (specifically for Blazor, if any; link to Razor docs for the rest)
-    * [ ] Blazor Components (DI)
-    * [ ] Blazor JavaScript and TypeScript interop
-    * [ ] Blazor Render Fragments
-    * [ ] Blazor layouts
-    * [ ] Blazor server-side rendering
-    * [ ] Blazor routing
-    * [ ] Blazor lifecycle (with StateHasChanged)
-    * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
-    * [ ] Blazor databinding and validation
-    * [ ] Blazor event binding
-    * [ ] Blazor logging
-    * [ ] Blazor error handling
+  * [ ] Authoring Blazor components
+    - Using Razor
+    - Server-side rendering in code
+    - Inline vs code behind
+    - Event handling
+    - Data binding and validation
+    - Rendering child content
+    - Building reusable component libraries
+    - Logging
+    - Error handling
+  * [ ] Using Blazor components
+    - Providing parameters
+    - Specifying child content
+    - Routing
+  * [ ] Built-in Blazor components
+    - NavLink
+  * [ ] Blazor layouts
+    - Defining layouts
+    - Using layouts
+  * [ ] Dependency injection in Blazor
+    - Configuring services
+    - Resolving services
+    - Built-in services
+  * [ ] Blazor app and component life cycle
+    - StateHasChanged
+  * [ ] JavaScript and TypeScript interop in Blazor
+  * [ ] Blazor Render Fragments
+  * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
   * [ ] Test and debug Blazor apps
     * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
     * [ ] Blazor unit testing
