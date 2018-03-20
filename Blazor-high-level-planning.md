@@ -1,37 +1,38 @@
 # Outline
 
-* [ ] Blazor (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
-  * [ ] Build your first Blazor app (IDE agnostic xplat format; standalone app; downloadable sample)
-  * [ ] Build a client-server Blazor app (IDE agnostic xplat format; downloadable sample)
-  * [ ] Introduction to Blazor (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
+**BOLD** topics written for 0.1.0 release.
+Sections marked \* (asterisk) written for 0.1.0 release.
+
+* [ ] **Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+  * [ ] **Build your first Blazor app** (IDE agnostic xplat format; client-server projects; downloadable sample)
+  * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
-  * [ ] Authoring Blazor components
-    - Using Razor
+  * [ ] **Authoring Blazor components**
+    - Using Razor\*
     - Server-side rendering in code
-    - Inline vs code behind
-    - Event handling
-    - Data binding and validation
-    - Rendering child content
+    - Inline vs code behind\*
+    - Event handling\*
+    - Data binding and validation\*
+    - Rendering child content\* (later, render fragments)
     - Building reusable component libraries
     - Logging
     - Error handling
-  * [ ] Using Blazor components
-    - Providing parameters
-    - Specifying child content
-    - Routing
+  * [ ] **Using Blazor components**
+    - Providing parameters\*
+    - Specifying child content\*
+    - Routing\*
   * [ ] Built-in Blazor components
     - NavLink
-  * [ ] Blazor layouts
-    - Defining layouts
-    - Using layouts
-  * [ ] Dependency injection in Blazor
-    - Configuring services
-    - Resolving services
-    - Built-in services
+  * [ ] **Blazor layouts**
+    - Defining layouts\*
+    - Using layouts\*
+  * [ ] **Dependency injection in Blazor**
+    - Configuring services\*
+    - Resolving services\*
+    - Built-in services\*
   * [ ] Blazor app and component life cycle
     - StateHasChanged
   * [ ] JavaScript and TypeScript interop in Blazor
-  * [ ] Blazor Render Fragments
   * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
   * [ ] Test and debug Blazor apps
     * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
@@ -39,18 +40,15 @@
   * [ ] Blazor data access
   * [ ] Blazor security
   * [ ] Blazor performance
-  * [ ] Host and deploy Blazor (initial content: hosting in ASP.NET Core, publishing, IL trimming)
-    * [ ] Blazor standalone deployments
-      * [ ] Host Blazor on the Azure CDN
-      * [ ] Host Blazor on a file server
-      * [ ] Host Blazor on GitHub Pages
-    * [ ] Blazor client-server deployments (Tap *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs)
-      * [ ] Host Blazor on Windows with Azure App Service
-      * [ ] Host Blazor on Windows with IIS
-      * [ ] Host Blazor on Linux with Nginx
+  * [ ] **Host and deploy Blazor**
+    - Link *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs to cover server-side deployment
+    - Standalone deployments\* (if needed, notes on Azure CDN, file server, GitHub Pages)
+    - Hosting in ASP.NET Core\*
+    - Publishing\*
+    - IL trimming\*
     * [ ] Blazor directory structure
     * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
-  * [ ] Blazor troubleshooting
+  * [ ] **Blazor troubleshooting**
     * [ ] Blazor common errors reference
 
 # Notes
@@ -72,5 +70,9 @@ The following topics will be created on a `blazor` branch, reviewed, and approve
 1. Blazor (landing page) (PR 1)
 1. Introduction to Blazor: Index (PR 2)
 1. Build your first Blazor app (PR 3)
-1. Host and deploy Blazor: Index (PR 4)
-1. Blazor troubleshooting: Index (PR 5)
+1. Authoring Blazor components (PR 4)
+1. Using Blazor components (PR 5)
+1. Blazor layouts (PR 6)
+1. Dependency injection in Blazor (PR 7)
+1. Host and deploy Blazor: Index (PR 8)
+1. Blazor troubleshooting: Index (PR 9)
