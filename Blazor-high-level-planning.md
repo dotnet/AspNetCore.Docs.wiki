@@ -71,7 +71,6 @@ The following topics will be created on a `blazor` branch, reviewed, and approve
 
 1. Blazor (landing page) (PR 1)
 1. Introduction to Blazor: Index (PR 2)
-1. Get started with Blazor: Index (PR 3)
-1. Build your first Blazor app (PR 4)
-1. Host and deploy Blazor: Index (PR 5)
-1. Blazor troubleshooting: Index (PR 6)
+1. Build your first Blazor app (PR 3)
+1. Host and deploy Blazor: Index (PR 4)
+1. Blazor troubleshooting: Index (PR 5)
