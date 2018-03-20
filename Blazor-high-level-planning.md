@@ -39,7 +39,7 @@
   * [ ] Blazor data access
   * [ ] Blazor security
   * [ ] Blazor performance
-  * [ ] Host and deploy Blazor
+  * [ ] Host and deploy Blazor (initial content: hosting in ASP.NET Core, publishing, IL trimming)
     * [ ] Blazor standalone deployments
       * [ ] Host Blazor on the Azure CDN
       * [ ] Host Blazor on a file server
