@@ -3,7 +3,7 @@
 **BOLD** topics written for 0.1.0 release.
 Sections marked \* (asterisk) written for 0.1.0 release.
 
-* [ ] **Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
+* [ ] **ASP.NET Core Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
   * [ ] **Build your first Blazor app** (app name: **MyBlazorApp**; IDE agnostic xplat format; client-server projects; downloadable sample)
   * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
@@ -67,7 +67,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
 
 The following topics will be created on a `blazor` branch, reviewed, and approved. When 0.1.0 is released, the `blazor` branch will be merged into `master`.
 
-1. Blazor (landing page) (PR 1)
+1. ASP.NET Core Blazor (landing page) (PR 1)
 1. Introduction to Blazor: Index (PR 2)
 1. Build your first Blazor app (PR 3)
 1. Create Blazor components (PR 4)
