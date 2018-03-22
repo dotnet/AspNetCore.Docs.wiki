@@ -7,7 +7,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
   * [ ] **Build your first Blazor app** (app name: **MyBlazorApp**; IDE agnostic xplat format; client-server projects; downloadable sample)
   * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (Ref: Advanced technical content from Steve's post; WebAssembly compilation modes)
-  * [ ] **Author Blazor components**
+  * [ ] **Create Blazor components**
     - Using Razor\*
     - Server-side rendering in code
     - Inline vs code behind\*
@@ -70,7 +70,7 @@ The following topics will be created on a `blazor` branch, reviewed, and approve
 1. Blazor (landing page) (PR 1)
 1. Introduction to Blazor: Index (PR 2)
 1. Build your first Blazor app (PR 3)
-1. Author Blazor components (PR 4)
+1. Create Blazor components (PR 4)
 1. Use Blazor components (PR 5)
 1. Blazor layouts (PR 6)
 1. Dependency injection in Blazor (PR 7)
