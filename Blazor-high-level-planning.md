@@ -39,6 +39,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
   * [ ] Blazor data access
   * [ ] Blazor security
   * [ ] Blazor performance
+  * [ ] Blazor analytics
   * [ ] **Host and deploy Blazor**
     - Link *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs to cover server-side deployment
     - Standalone deployments\* (if needed, notes on Azure CDN, file server, GitHub Pages)
