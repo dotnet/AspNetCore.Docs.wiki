@@ -31,7 +31,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
     - Built-in services\*
   * [ ] Blazor app and component life cycle
     - StateHasChanged
-  * [ ] JavaScript and TypeScript interop in Blazor
+  * [ ] JavaScript and TypeScript interop in Blazor (e.g., https://github.com/aspnet/Blazor/issues/348)
   * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
   * [ ] Test and debug Blazor apps
     * [ ] Blazor development-time testing ([live reloading \#193](https://github.com/aspnet/Blazor/pull/193))
