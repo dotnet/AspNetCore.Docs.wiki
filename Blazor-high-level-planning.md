@@ -65,14 +65,13 @@ Sections marked \* (asterisk) written for 0.1.0 release.
 
 # Topic development sequence
 
-The following topics will be created on a `blazor` branch, reviewed, and approved. When 0.1.0 is released, the `blazor` branch will be merged into `master`.
+The following topics will be created on a `blazor-docs` branch, reviewed, and approved. When 0.1.0 is released, the `blazor-docs` branch will be merged into `master`.
 
-1. ASP.NET Core Blazor (landing page) (PR 1)
-1. Introduction to Blazor: Index (PR 2)
-1. Build your first Blazor app (PR 3)
-1. Create Blazor components (PR 4)
-1. Use Blazor components (PR 5)
-1. Blazor layouts (PR 6)
-1. Dependency injection in Blazor (PR 7)
-1. Host and deploy Blazor: Index (PR 8)
-1. Troubleshoot Blazor: Index (PR 9)
+1. ASP.NET Core Blazor (landing page)
+1. Introduction to Blazor: Index
+1. Blazor components: Index
+1. Blazor layouts: Index
+1. Dependency injection in Blazor
+1. Build your first Blazor app
+1. Host and deploy Blazor: Index
+1. Troubleshoot Blazor: Index
