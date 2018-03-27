@@ -7,7 +7,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
   * [ ] **Build your first Blazor app** (app name: **MyBlazorApp**; IDE agnostic xplat format; client-server projects; downloadable sample)
   * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (advanced technical content)
-  * [ ] **Create Blazor components** (Index topic to hold all initial content)
+  * [ ] **Blazor components** (Index topic to hold all initial content)
     - Using Razor\*
     - Server-side rendering in code
     - Inline vs code behind\*
@@ -17,12 +17,11 @@ Sections marked \* (asterisk) written for 0.1.0 release.
     - Building reusable component libraries
     - Logging
     - Error handling
-  * [ ] **Use Blazor components** (Index topic to hold all initial content)
     - Providing parameters\*
     - Specifying child content\*
     - Routing\*
-  * [ ] Built-in Blazor components
-    - NavLink
+    - Built-in Blazor components
+      * NavLink
   * [ ] **Blazor layouts**
     - Defining layouts\*
     - Using layouts\*
