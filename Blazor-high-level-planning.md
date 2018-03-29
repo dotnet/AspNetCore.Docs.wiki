@@ -46,7 +46,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
     - Hosting in ASP.NET Core\*
     - Publishing\*
     - IL trimming\*
-    * [ ] Blazor directory structure
+    * [ ] Blazor directory structure (https://github.com/aspnet/Blazor/issues/413)
     * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
   * [ ] **Troubleshoot Blazor**
     * [ ] Blazor common errors reference
