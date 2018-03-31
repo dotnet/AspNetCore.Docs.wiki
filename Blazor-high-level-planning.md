@@ -1,7 +1,7 @@
 # Outline
 
-**BOLD** topics written for 0.1.0 release.
-Sections marked \* (asterisk) written for 0.1.0 release.
+**BOLD** topics written for 0.2.0 release.
+Sections marked \* (asterisk) written for 0.2.0 release.
 
 * [ ] **ASP.NET Core Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
   * [ ] **Tutorials**
