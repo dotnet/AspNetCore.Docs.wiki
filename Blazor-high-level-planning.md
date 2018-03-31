@@ -4,7 +4,8 @@
 Sections marked \* (asterisk) written for 0.1.0 release.
 
 * [ ] **ASP.NET Core Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
-  * [ ] **Build your first Blazor app** (app name: **MyBlazorApp**; IDE agnostic xplat format; client-server projects; downloadable sample)
+  * [ ] **Tutorials**
+    * [ ] **Build your first Blazor app** (app name: **MyBlazorApp**; four topics (VS, VS Mac, VSC, CLI); client-server project; downloadable sample)
   * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (advanced technical content)
   * [ ] **Blazor components** (Index topic to hold all initial content)
@@ -48,7 +49,7 @@ Sections marked \* (asterisk) written for 0.1.0 release.
     - IL trimming\*
     * [ ] Blazor directory structure (https://github.com/aspnet/Blazor/issues/413)
     * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
-  * [ ] **Troubleshoot Blazor**
+  * [ ] Troubleshoot Blazor
     * [ ] Blazor common errors reference
 
 # Notes
@@ -74,4 +75,3 @@ The following topics will be created on a `blazor-docs` branch, reviewed, and ap
 1. Dependency injection in Blazor
 1. Build your first Blazor app
 1. Host and deploy Blazor: Index
-1. Troubleshoot Blazor: Index
